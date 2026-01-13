@@ -26,7 +26,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 3,
-    image: '/images/plumbing.png',
+    image: '/images/Plumbing.png',
     date: '16 OCT 2024',
     title: 'How to Unblock a Drain – Safely and Effectively',
     category: 'HANDYMAN',

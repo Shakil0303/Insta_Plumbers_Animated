@@ -2,8 +2,8 @@ export const SERVICES = [
   {
     id: "plumbing",
     title: "Plumbing",
-    image: "/images/plumbing.png",
-    badge: "/images/plumbing1.svg",
+    image: "/images/Plumbing.png",
+    badge: "/images/Plumbing1.svg",
     description:
       "Fixing everything from dripping taps to major pipe bursts and blocked toilets—fast and reliable.",
     link: "/services/plumbing",
@@ -20,8 +20,8 @@ export const SERVICES = [
   {
     id: "heating",
     title: "Heating",
-    image: "/images/heating.png",
-    badge: "/images/heating3.svg",
+    image: "/images/Heating.png",
+    badge: "/images/Heating3.svg",
     description:
       "Expert repairs and installations for radiators, boilers, and central heating systems to keep your home warm.",
     link: "/services/heating",
